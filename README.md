@@ -8,6 +8,14 @@ A one-line ode to 47 open browser tabs and zero regrets, printed by a tiny TypeS
 
 > I have 47 tabs open and zero regrets — each one is a future version of me that I refuse to let die.
 
+## Why this line
+
+Every open tab is a plan someone made: an article to read later, a tutorial to finish someday, a product to compare, a half-written idea. Each one is a version of me that was going to do that thing — a future self, waiting in a tab. Closing a tab feels like letting that future self die, so none of them get closed. The line is not really about tabs at all; it is about refusing to give up on all the small futures we keep open, even when there are 47 of them and we know we will never get to most.
+
+## How it works
+
+There is exactly one statement: a single `console.log` that prints the line. No dependencies, no arguments, no configuration. `main.ts` holds the line and nothing else — run it and the ode appears on stdout, then the program exits.
+
 ## Run it
 
 ```sh
